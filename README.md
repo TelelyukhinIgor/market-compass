@@ -16,7 +16,7 @@
 
 Market Compass turns scattered market checks into one explainable workflow: inspect price structure across six instruments, see where important levels came from, keep strong levels even when they sit off the visible scale, and deliver the same chart view to Telegram.
 
-Built by **Igor Telelyukhin**, who organizes how people and businesses work with AI where mistakes are expensive. This dashboard is a published research tool. Independent stress testing of trading strategies is a [separate consulting practice](https://github.com/TelelyukhinIgor/TelelyukhinIgor/blob/main/docs/strategy-validation.md).
+Built by **Igor Telelyhin**, who organizes how people and businesses work with AI where mistakes are expensive. This dashboard is a published research tool. Independent stress testing of trading strategies is a [separate consulting practice](https://github.com/TelelyukhinIgor/TelelyukhinIgor/blob/main/docs/strategy-validation.md).
 
 ## For technical due diligence
 
@@ -123,6 +123,6 @@ Original application code and documentation are under the [PolyForm Noncommercia
 If you need an independent review of a trading process or strategy — especially where tail risk, grid or martingale structures, or overfitting are a concern — or if you want this research workflow adapted to your own desk:
 
 - Email: [igor@telelyhin.com](mailto:igor@telelyhin.com)
-- LinkedIn: [Igor Telelyukhin](https://www.linkedin.com/in/igor-telelyukhin/)
+- LinkedIn: [Igor Telelyhin](https://www.linkedin.com/in/igor-telelyhin/)
 
 This repository is a public showcase copy with portable configuration and synthetic demo data. It is not a hosted service. Credentials, live databases, recipient lists, and schedules are not included, and publishing the source does not create a running deployment.
